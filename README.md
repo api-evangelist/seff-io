@@ -1,4 +1,4 @@
-# seff.io File Share
+# seff.io
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,153 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-seff.io File Share is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://seff.io/
+seff.io is a free, anonymous file sharing and cloud storage service: upload files (resumable TUS uploads up to about 10 GB) and share them via short links, with no account, API key or OAuth flow required. Uploads are gated by a proof-of-work captcha, files expire after a chosen lifetime between five minutes and 24 hours, and downloads are served from a global CDN. The service is AI/agent ready, exposing a Model Context Protocol (MCP) server over Streamable HTTP at https://seff.io/mcp (listed in the MCP Registry as io.seff/share) and an auth.md guide for agents. It is currently in beta with no paid tier.
+
+**Areas:** Company · File Sharing · Cloud Storage · File Upload · MCP · AI Agents · Anonymous
+
+## seff.io on APIs.io
+
+Everything profiled for seff.io is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/seff-io/](https://apis.io/providers/seff-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (7)
+
+- [seff.io Captcha API](https://apis.io/apis/seff-io/seff-io-captcha-api/) — The Captcha API from seff.io, for captcha.
+- [seff.io Cdn API](https://apis.io/apis/seff-io/seff-io-cdn-api/) — The Cdn API from seff.io, for cdn.
+- [seff.io Files API](https://apis.io/apis/seff-io/seff-io-files-api/) — The Files API from seff.io, for files.
+- [seff.io MCP API](https://apis.io/apis/seff-io/seff-io-mcp-api/) — The Mcp API from seff.io, for mcp.
+- [seff.io Preview API](https://apis.io/apis/seff-io/seff-io-preview-api/) — The Preview API from seff.io, for preview.
+- [seff.io Share API](https://apis.io/apis/seff-io/seff-io-share-api/) — The Share API from seff.io, for share.
+- [seff.io Health Check API](https://apis.io/apis/seff-io/seff-io-health-check-api/) — The Health Check API from seff.io, for health check.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [seff.io Agentic Access](https://apis.io/agentic-access/seff-io/seff-io-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [HealthReport](https://apis.io/schemas/seff-io/seff-io-health-report/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Seff Io Context](https://apis.io/jsonld/seff-io/seff-io-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [seff.io Openapi Overlay](https://apis.io/overlays/seff-io/seff-io-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [seff.io API Rules](https://apis.io/rules/seff-io/seff-io-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [seff.io Authentication](https://apis.io/security/seff-io/seff-io-authentication/)
+- [seff.io Domain Security](https://apis.io/security/seff-io/seff-io-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [seff.io Plans Pricing](https://apis.io/plans/seff-io/seff-io-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [seff.io Rate Limits](https://apis.io/rate-limits/seff-io/seff-io-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://seff.io/)
+- [Documentation](https://seff.io/mcp.html)
+- [Pricing](https://seff.io/pricing.html)
+- [Support](https://seff.io/contact.html)
+- [Security](https://seff.io/security.html)
+- [Terms of service](https://seff.io/terms.html)
+- [Privacy policy](https://seff.io/privacy.html)
+
+## API Evangelist rating
+
+**Kin Score 51.7** — developing · rubric 0.43.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 56.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 33.8 |
+| Developer ergonomics | 31.9 |
+| Access clarity | 40.9 |
+
+**Agent readiness 64.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | deployed |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | self |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | yes |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 26.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/seff-io/](https://apis.io/providers/seff-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for seff.io: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/seff-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
